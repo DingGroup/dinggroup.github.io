@@ -38,6 +38,10 @@ hide:
     <span class="person-role">Graduate Student</span>
     <span class="person-edu">BS, Sichuan University</span>
 
+-   <span class="person-name">Yanming Xiong</span>
+    <span class="person-role">Graduate Student</span>
+    <span class="person-edu">BS, Peking University</span>
+
 </div>
 
 ## Undergraduate Students
