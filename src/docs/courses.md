@@ -5,4 +5,4 @@ hide:
   - toc
 ---
 
-[**Chem 193 - Machine Learning & Molecular Simulations in Biophysics**](https://dinglab.io/chem193/)
+[**Chem 193 - Machine Learning & Molecular Simulations in Biophysics**](https://dinggroup.github.io/chem193/)

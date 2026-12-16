@@ -1,6 +1,6 @@
 [project]
 site_name = "Ding Group at Tufts University"
-site_url = "https://dinglab.io/"
+site_url = "https://dinggroup.github.io/"
 
 # Zensical does not support the awesome-pages plugin, so the page order
 # (formerly in docs/.pages) is defined here. Titles come from each page.
