@@ -10,6 +10,7 @@ names=(
     "Sophia-Gerogiannis"
     "Khoa-Nguyen"
     "Tomas-Carreno"
+    "Yanming-Xiong"
 )
 
 for name in "${names[@]}"; do

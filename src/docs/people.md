@@ -38,7 +38,8 @@ hide:
     <span class="person-role">Graduate Student</span>
     <span class="person-edu">BS, Sichuan University</span>
 
--   <span class="person-name">Yanming Xiong</span>
+-   ![Photo of Yanming Xiong](./_static/people/Yanming-Xiong.jpg){ .person-photo }
+    <span class="person-name">Yanming Xiong</span>
     <span class="person-role">Graduate Student</span>
     <span class="person-edu">BS, Peking University</span>
 
